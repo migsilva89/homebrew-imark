@@ -1,6 +1,6 @@
 cask "imark" do
-  version "0.8.1"
-  sha256 "bacb62a6296ef663c83073591b64ae4bdcc0f7b2de4e0a48af1a1f81a4bc1b74"
+  version "0.9.0"
+  sha256 "031d3976c486145da92f78e7841373eede2f4679ebe98178575d8132db6b76f4"
 
   url "https://github.com/migsilva89/imark/releases/download/v#{version}/Imark-#{version}.dmg"
   name "Imark"
